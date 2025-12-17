@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: go-auth-config
+  namespace: go-auth
+  labels:
+    app: go-auth
+data:
+  SERVER_PORT: "8080"
+  DB_HOST: "postgres"
+  DB_PORT: "5432"
+  DB_NAME: "goauth"
+  DB_USER: "postgres"
+  ACCESS_TOKEN_EXPIRY: "60"
+  REFRESH_TOKEN_EXPIRY: "10080"
+  DB_GO_ROUTINES: "false"

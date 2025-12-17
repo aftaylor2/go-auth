@@ -1,0 +1,12 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: go-auth
+  namespace: go-auth
+  labels:
+    app: go-auth
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: go-auth
